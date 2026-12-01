@@ -1,6 +1,6 @@
 # INFO-SAINZ
 
-Portal informativo estudiantil, construido con HTML, CSS y JavaScript sin backend. La portada incluye búsqueda, filtros por categoría, lectura de artículos, menú móvil y opciones para compartir. Los artículos viven como datos locales en `app.js`. El archivo `logo.jpeg` contiene el emblema del Colegio Nacional Antonio José de Sainz, mostrado junto a la identificación del estudiante.
+Portal informativo estudiantil, construido con HTML, CSS y JavaScript sin backend. Incluye navegación fija entre secciones con indicador de sección activa, búsqueda, filtros por categoría, lectura de artículos, menú móvil y opciones para compartir. El diseño usa los tonos azul y amarillo del emblema escolar. Los 22 artículos iniciales viven como datos locales en `app.js`. El archivo `logo.jpeg` contiene el emblema del Colegio Nacional Antonio José de Sainz, mostrado junto a la identificación del estudiante.
 
 ## Publicar gratis en GitHub Pages
 

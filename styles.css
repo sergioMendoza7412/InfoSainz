@@ -11,3 +11,34 @@
 .student-credit small{font-size:10px;color:#778496}.student-credit small i{font-style:normal;color:var(--red);padding:0 4px}
 .student-tag{margin-left:auto;border:1px solid #e3e8ef;color:#68778b;font-size:8px;font-weight:800;letter-spacing:.11em;padding:8px 10px;border-radius:2px}
 @media(max-width:600px){.student-inner{min-height:76px;gap:9px}.student-inner>img{width:43px;height:43px}.student-school span,.student-credit>span{font-size:6px;letter-spacing:.08em}.student-school strong{font-size:10px}.student-divider{height:34px;margin:0}.student-credit strong{font-size:12px}.student-credit small{font-size:9px}.student-tag{display:none}}
+/* Identidad INFO-SAINZ: azul y amarillo del emblema escolar */
+:root{--navy:#101b67;--blue:#183bb1;--red:#f2cf28;--ink:#14203a;--paper:#f5f7fb}
+html{scroll-padding-top:148px}
+.masthead{position:sticky;top:0;z-index:30;background:var(--navy);box-shadow:0 5px 20px #071a3320}
+.nav-link.active:after{background:#f2cf28;height:3px}
+.nav-link:hover{color:#ffe87c}
+.ticker{background:#f2cf28;color:#14204c}
+.ticker-label{background:#101b67;color:#fff}
+.ticker-item{color:#14204c}
+.ticker-item:before{color:#2342ae}
+.live-dot{background:#f2cf28;box-shadow:0 0 0 4px #f2cf2838}
+.ticker-label .live-dot{background:#ffe567;box-shadow:0 0 0 4px #ffffff20}
+@keyframes pulse{50%{box-shadow:0 0 0 7px #f2cf2814}}
+.brand-mark span,.brand-copy strong span{color:#f2cf28}
+.section-kicker{color:#183bb1}
+.kicker-rule{background:#f2cf28}
+.category-label{background:#f2cf28;color:#101b67}
+.button-red{background:#f2cf28;color:#101b67;font-weight:800}
+.button-red:hover{background:#ffdf45;color:#101b67}
+.button-light span,.read-link span{color:#bd9200}
+.topic-card .mini-cat{color:#183bb1}
+.student-school strong{color:#183bb1}
+.student-credit small i{color:#bd9200}
+.band-section{background:#111f7e}
+.values-icon{background:#fff3b9;color:#142b91}
+.values-strip>a{color:#183bb1}
+footer{background:#0c174f}
+.footer-links a:hover{color:#ffe266}
+.nav-link:focus-visible,.button:focus-visible,.filter-btn:focus-visible,.read-link:focus-visible,.topic-head>a:focus-visible{outline:3px solid #f2cf28;outline-offset:3px}
+.topic-block,#oruro,#ultimas,#inicio{scroll-margin-top:148px}
+@media(max-width:600px){html{scroll-padding-top:126px}.topic-block,#oruro,#ultimas,#inicio{scroll-margin-top:126px}.masthead{box-shadow:0 4px 16px #071a3330}}
